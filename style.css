@@ -1,0 +1,20 @@
+.grid-container {
+  display: grid;
+  /* 3 ta bir xil o'lchamdagi ustun yaratish */
+  grid-template-columns: 1fr 1fr 1fr;
+  /* Qutilar orasidagi masofa */
+  gap: 10px;
+}
+
+.item {
+  background-color: #3498db;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+/* 
+display: grid; — bu buyruq konteynerni "grid" rejimidagi sahifaga aylantiradi.
+
+1fr — bu "bitta fraksiya" degani. Ya'ni, ekran bo'sh joyini teng bo'lishini bildiradi.
+
+gap — qutilar orasidagi "tirqish"ni avtomatik qo'shadi, avvalgidek margin yozib qiynalmaysiz. */
